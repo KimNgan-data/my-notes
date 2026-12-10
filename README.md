@@ -1,2 +1,2 @@
-Xin chao, toi la lan
+Ghi chu cua toi
 Hoc git hom nay
